@@ -47,7 +47,7 @@ public:
 };
 
 
-// Book Class
+
 class Book : public LibraryItem
 {
 public:
@@ -89,7 +89,7 @@ public:
 };
 
 
-// DVD Class
+
 class DVD : public LibraryItem
 {
 public:
@@ -131,7 +131,7 @@ public:
 };
 
 
-// Magazine Class
+
 class Magazine : public LibraryItem
 {
 public:
